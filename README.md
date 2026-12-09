@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `knead` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # knead
 
 **Encryption keys derived from passwords with a salted KDF — a shared, password-leaking key proven blocked both ways in CI.**
